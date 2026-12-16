@@ -1,0 +1,39 @@
+1. Script ejecutado: 02-blast.sbatch
+
+2. Comando utilizado para enviarlo a la cola:
+busqueda=$(sbatch --parsable 02-blast.sbatch)
+
+3. Identificador del trabajo (JobID): 1
+
+4. Estado del trabajo:
+$ squeue -u "$USER"
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+(La cola aparece vacía porque el trabajo ya había finalizado al consultarla)
+
+5. Salida generada por el trabajo:
+$ cat blast-1.out
+Resultado: resultados/hits-1.tsv
+Número de alineamientos: 2
+
+$ head resultados/hits-1.tsv
+consulta_docente        referencia_objetivo     100.000 180     1.24e-93     325
+consulta_docente        referencia_objetivo     100.000 12      0.020   22.91. Script ejecutado: 02-blast.sbatch
+
+2. Comando utilizado para enviarlo a la cola:
+busqueda=$(sbatch --parsable 02-blast.sbatch)
+
+3. Identificador del trabajo (JobID): 1
+
+4. Estado del trabajo:
+$ squeue -u "$USER"
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+(La cola aparece vacía porque el trabajo ya había finalizado al consultarla)
+
+5. Salida generada por el trabajo:
+$ cat blast-1.out
+Resultado: resultados/hits-1.tsv
+Número de alineamientos: 2
+
+$ head resultados/hits-1.tsv
+consulta_docente        referencia_objetivo     100.000 180     1.24e-93     325
+consulta_docente        referencia_objetivo     100.000 12      0.020   22.9
